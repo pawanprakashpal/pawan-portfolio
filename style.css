@@ -1,0 +1,346 @@
+/* ============================================================
+   Pawan Prakash Pal — Portfolio
+   Plain CSS, no build step, no dependencies.
+   ============================================================ */
+
+:root {
+    --color-bg: #ffffff;
+    --color-text: #1a1a1a;
+    --color-muted: #5a5a5a;
+    --color-accent: #1F3A5F;
+    --color-accent-hover: #2C5282;
+    --color-border: #e5e7eb;
+    --color-card-bg: #fafafa;
+    --color-kicker: #6b7280;
+
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Consolas, "Liberation Mono", Menlo, monospace;
+
+    --max-width: 720px;
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2.5rem;
+    --space-xl: 4rem;
+    --space-xxl: 6rem;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-sans);
+    color: var(--color-text);
+    background: var(--color-bg);
+    line-height: 1.6;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-xl) var(--space-md);
+}
+
+section {
+    margin-bottom: var(--space-xxl);
+}
+
+/* ============================================================
+   Hero
+   ============================================================ */
+
+.hero {
+    margin-top: var(--space-lg);
+    margin-bottom: var(--space-xxl);
+}
+
+.kicker {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--color-kicker);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--space-sm);
+}
+
+h1 {
+    font-size: clamp(2.25rem, 5vw, 3rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: var(--space-md);
+    color: var(--color-text);
+}
+
+.lede {
+    font-size: 1.25rem;
+    line-height: 1.5;
+    color: var(--color-text);
+    margin-bottom: var(--space-lg);
+    max-width: 600px;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.links a {
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.links a:hover {
+    color: var(--color-accent-hover);
+    border-bottom-color: var(--color-accent-hover);
+}
+
+/* ============================================================
+   Section Headings
+   ============================================================ */
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: var(--space-md);
+    color: var(--color-text);
+    position: relative;
+    padding-bottom: var(--space-xs);
+    border-bottom: 1px solid var(--color-border);
+}
+
+h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+    color: var(--color-text);
+}
+
+h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: var(--space-xs);
+}
+
+/* ============================================================
+   About
+   ============================================================ */
+
+.about p {
+    margin-bottom: var(--space-sm);
+    color: var(--color-text);
+}
+
+.about p:last-child {
+    margin-bottom: 0;
+}
+
+/* ============================================================
+   Work / Cards
+   ============================================================ */
+
+.card {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: var(--space-md);
+    margin-bottom: var(--space-md);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+    border-color: var(--color-accent);
+}
+
+.card:last-child {
+    margin-bottom: 0;
+}
+
+.card .meta {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--color-muted);
+    margin-bottom: var(--space-sm);
+}
+
+.card p {
+    color: var(--color-text);
+    margin-bottom: var(--space-xs);
+}
+
+.card-links {
+    margin-top: var(--space-sm);
+}
+
+.card-links a {
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.card-links a:hover {
+    text-decoration: underline;
+}
+
+/* ============================================================
+   Writing
+   ============================================================ */
+
+.post-list {
+    list-style: none;
+}
+
+.post-list li {
+    padding: var(--space-sm) 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.post-list li:last-child {
+    border-bottom: none;
+}
+
+.post-list a {
+    color: var(--color-text);
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: var(--space-xs);
+}
+
+.post-list a:hover {
+    color: var(--color-accent);
+}
+
+.post-meta {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--color-muted);
+}
+
+.more-link {
+    margin-top: var(--space-md);
+}
+
+.more-link a {
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.more-link a:hover {
+    text-decoration: underline;
+}
+
+/* ============================================================
+   Stack Grid
+   ============================================================ */
+
+.stack-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--space-md);
+}
+
+.stack-grid div {
+    padding: var(--space-sm) 0;
+}
+
+.stack-grid p {
+    color: var(--color-muted);
+    font-size: 0.95rem;
+}
+
+/* ============================================================
+   Contact
+   ============================================================ */
+
+.contact p {
+    margin-bottom: var(--space-sm);
+}
+
+.contact-links {
+    font-size: 1rem;
+}
+
+.contact-links a {
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-links a:hover {
+    text-decoration: underline;
+}
+
+.dot {
+    color: var(--color-muted);
+    margin: 0 var(--space-xs);
+}
+
+/* ============================================================
+   Footer
+   ============================================================ */
+
+footer {
+    margin-top: var(--space-xxl);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--color-border);
+    font-size: 0.85rem;
+    color: var(--color-muted);
+}
+
+.muted {
+    color: var(--color-muted);
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 600px) {
+    main {
+        padding: var(--space-md) var(--space-md);
+    }
+
+    section {
+        margin-bottom: var(--space-xl);
+    }
+
+    .hero {
+        margin-bottom: var(--space-xl);
+    }
+
+    .lede {
+        font-size: 1.1rem;
+    }
+
+    .links {
+        gap: var(--space-sm);
+    }
+}
+
+/* ============================================================
+   Selection
+   ============================================================ */
+
+::selection {
+    background: var(--color-accent);
+    color: white;
+}
