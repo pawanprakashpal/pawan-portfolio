@@ -3,101 +3,313 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pawan Prakash Pal — Principal Platform Engineer</title>
-    <meta name="description" content="Principal-level Platform Engineer with 16+ years building high-throughput distributed systems on Azure. Multi-tenant SaaS, AI-driven observability, cost-efficient cloud architecture.">
+    <title>Pawan Prakash Pal — Platform Engineer</title>
+    <meta name="description" content="Platform engineer with 16+ years on Azure. I build systems that don't run on hope — distributed architectures, multi-tenant platforms, AI-driven observability.">
     <meta name="author" content="Pawan Prakash Pal">
+    <meta name="keywords" content="Platform Engineer, Principal Engineer, Azure, Kubernetes, AKS, Terraform, C#, .NET, Distributed Systems, Site Reliability Engineering, SRE, Multi-tenant SaaS, Cloud Architecture, AI Observability, AIOps, OpenTelemetry">
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Pawan Prakash Pal — Principal Platform Engineer">
-    <meta property="og:description" content="Building high-throughput distributed systems on Azure. Multi-tenant SaaS, AI-driven observability, cost-efficient cloud architecture.">
+    <meta property="og:title" content="Pawan Prakash Pal — Platform Engineer">
+    <meta property="og:description" content="I build systems that don't run on hope. Sixteen years of distributed systems, multi-tenant platforms, and AI-driven observability on Azure.">
     <meta property="og:type" content="profile">
     <meta property="og:url" content="https://pawanpal.dev">
 
-    <!-- Structured Data -->
+    <!-- Theme detection runs early to avoid flash -->
+    <script>
+        (function() {
+            var stored = localStorage.getItem('theme');
+            if (stored) {
+                document.documentElement.setAttribute('data-theme', stored);
+            }
+        })();
+    </script>
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Pawan Prakash Pal",
         "jobTitle": "Principal Platform Engineer",
-        "description": "Principal-level Platform Engineer with 16+ years building high-throughput distributed systems on Azure.",
+        "description": "Platform engineer with 16+ years building distributed systems on Azure — multi-tenant SaaS, AI-driven observability, cost-efficient cloud architecture.",
         "url": "https://pawanpal.dev",
         "sameAs": [
             "https://www.linkedin.com/in/pawanprakashpal/",
             "https://github.com/pawanprakashpal",
             "https://pawanpalblog.wordpress.com/"
-        ],
-        "knowsAbout": [
-            "Azure",
-            "Kubernetes",
-            "Distributed Systems",
-            "Site Reliability Engineering",
-            "Platform Engineering",
-            "Terraform",
-            "Multi-tenant Architecture"
         ]
     }
     </script>
 
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231F3A5F'/%3E%3Ctext x='50' y='65' font-family='Arial' font-size='50' font-weight='bold' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231F3A5F'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='56' font-weight='700' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
 </head>
 <body>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" aria-label="Toggle dark mode" onclick="toggleTheme()">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+    </button>
+
     <main>
+
         <!-- HERO -->
         <section class="hero">
-            <p class="kicker">Principal-level Platform Engineer</p>
+            <div class="hero-glow"></div>
             <h1>Pawan Prakash Pal</h1>
-            <p class="lede">
-                I build high-throughput distributed systems on Azure — multi-tenant SaaS platforms, AI-driven observability, and cost-efficient cloud architecture.
+            <p class="lede">I build systems that don't run on hope.</p>
+            <p class="sub-lede">
+                Three things, ranked: systems that recover before I can finish my coffee, cloud bills that don't make the CFO sigh, and code that doesn't require a séance to understand. Sixteen years of refining the list &mdash; I'll let you know when I find a fourth.
             </p>
             <nav class="links" aria-label="Primary links">
-                <a href="https://www.linkedin.com/in/pawanprakashpal/" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://github.com/pawanprakashpal" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://pawanpalblog.wordpress.com/" target="_blank" rel="noopener">Blog</a>
-                <a href="mailto:onlypawanpal@gmail.com">Email</a>
+                <a href="#philosophy">Philosophy</a>
+                <a href="#work">Work</a>
+                <a href="#writing">Writing</a>
+                <a href="#stack">Stack</a>
+                <a href="#connect">Connect</a>
             </nav>
         </section>
 
-        <!-- ABOUT -->
-        <section class="about">
-            <h2>About</h2>
-            <p>
-                Sixteen years in platform engineering — primarily C# and .NET on Azure. Currently focused on multi-tenant SaaS platforms, infrastructure-as-code with Terraform, and reliability engineering at scale.
-            </p>
-            <p>
-                Recent work includes designing tenant isolation architectures for 400+ enterprise clients, scaling patient-facing healthcare platforms 4x in throughput, and architecting AI-powered SRE systems that learn from incident patterns and reduce MTTR through guarded auto-remediation.
-            </p>
-            <p>
-                I care about systems that recover gracefully, architectures that scale with business value, and engineers who don't get paged at 2 AM for problems the system should handle itself.
-            </p>
+        <!-- OUTCOMES DASHBOARD -->
+        <section class="outcomes" aria-label="Career outcomes">
+            <div class="outcomes-header">
+                <h2>Track Record</h2>
+                <span class="outcomes-meta">live · sampled across recent platforms</span>
+            </div>
+
+            <div class="panels">
+
+                <!-- Panel 1: p95 Latency -->
+                <article class="panel">
+                    <div class="panel-title">
+                        <span class="panel-title-text">p95 latency</span>
+                        <span class="panel-trend">▼ −88%</span>
+                    </div>
+                    <div class="panel-value">600<small>ms</small></div>
+                    <svg class="panel-chart" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
+                        <!-- Grid line -->
+                        <line class="chart-axis" x1="0" y1="42" x2="200" y2="42"/>
+                        <!-- Filled area -->
+                        <path class="chart-fill" d="M 0,8 L 20,10 L 40,9 L 60,12 L 80,16 L 100,22 L 120,30 L 140,35 L 160,38 L 180,40 L 200,42 L 200,50 L 0,50 Z"/>
+                        <!-- Line -->
+                        <path class="chart-line" d="M 0,8 L 20,10 L 40,9 L 60,12 L 80,16 L 100,22 L 120,30 L 140,35 L 160,38 L 180,40 L 200,42"/>
+                        <!-- End dot -->
+                        <circle class="chart-dot" cx="200" cy="42" r="3"/>
+                    </svg>
+                    <div class="panel-foot">
+                        <strong>5,000ms → 600ms</strong> · patient-facing platform
+                    </div>
+                </article>
+
+                <!-- Panel 2: Throughput -->
+                <article class="panel">
+                    <div class="panel-title">
+                        <span class="panel-title-text">throughput</span>
+                        <span class="panel-trend">▲ +300%</span>
+                    </div>
+                    <div class="panel-value">800<small>req/s</small></div>
+                    <svg class="panel-chart" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
+                        <!-- Bars growing -->
+                        <rect class="chart-bar-bg" x="0" y="0" width="200" height="50" opacity="0"/>
+                        <rect class="chart-bar" x="2" y="38" width="22" height="12" rx="1"/>
+                        <rect class="chart-bar" x="30" y="32" width="22" height="18" rx="1"/>
+                        <rect class="chart-bar" x="58" y="24" width="22" height="26" rx="1"/>
+                        <rect class="chart-bar" x="86" y="18" width="22" height="32" rx="1"/>
+                        <rect class="chart-bar" x="114" y="12" width="22" height="38" rx="1"/>
+                        <rect class="chart-bar" x="142" y="6" width="22" height="44" rx="1"/>
+                        <rect class="chart-bar" x="170" y="2" width="22" height="48" rx="1"/>
+                    </svg>
+                    <div class="panel-foot">
+                        <strong>200 → 800 req/s</strong> · async + cache + scale
+                    </div>
+                </article>
+
+                <!-- Panel 3: Cloud Cost -->
+                <article class="panel">
+                    <div class="panel-title">
+                        <span class="panel-title-text">cloud cost</span>
+                        <span class="panel-trend">▼ −60%</span>
+                    </div>
+                    <div class="panel-value">−60<small>%</small></div>
+                    <svg class="panel-chart" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
+                        <!-- Descending line over 6 months -->
+                        <line class="chart-axis" x1="0" y1="25" x2="200" y2="25"/>
+                        <path class="chart-fill" d="M 0,4 L 33,8 L 66,16 L 100,24 L 133,32 L 166,38 L 200,42 L 200,50 L 0,50 Z"/>
+                        <path class="chart-line" d="M 0,4 L 33,8 L 66,16 L 100,24 L 133,32 L 166,38 L 200,42"/>
+                        <!-- Month markers -->
+                        <circle class="chart-dot" cx="0" cy="4" r="2.5" opacity="0.4"/>
+                        <circle class="chart-dot" cx="33" cy="8" r="2.5" opacity="0.5"/>
+                        <circle class="chart-dot" cx="66" cy="16" r="2.5" opacity="0.6"/>
+                        <circle class="chart-dot" cx="100" cy="24" r="2.5" opacity="0.7"/>
+                        <circle class="chart-dot" cx="133" cy="32" r="2.5" opacity="0.8"/>
+                        <circle class="chart-dot" cx="166" cy="38" r="2.5" opacity="0.9"/>
+                        <circle class="chart-dot" cx="200" cy="42" r="3.5"/>
+                    </svg>
+                    <div class="panel-foot">
+                        <strong>6 months</strong> · right-size + ephemeral + reserved
+                    </div>
+                </article>
+
+                <!-- Panel 4: Environments -->
+                <article class="panel">
+                    <div class="panel-title">
+                        <span class="panel-title-text">non-prod environments</span>
+                        <span class="panel-trend neutral">3 + ∞</span>
+                    </div>
+                    <div class="panel-value">3<small>perm</small> + <span style="color:var(--color-accent)">∞</span><small>ephemeral</small></div>
+                    <svg class="panel-chart" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
+                        <!-- 8 squares fading + 3 solid + ∞ -->
+                        <g opacity="0.3">
+                            <rect class="chart-bar-bg" x="0" y="14" width="14" height="14" rx="2"/>
+                            <rect class="chart-bar-bg" x="18" y="14" width="14" height="14" rx="2"/>
+                            <rect class="chart-bar-bg" x="36" y="14" width="14" height="14" rx="2"/>
+                            <rect class="chart-bar-bg" x="54" y="14" width="14" height="14" rx="2"/>
+                            <rect class="chart-bar-bg" x="72" y="14" width="14" height="14" rx="2"/>
+                        </g>
+                        <text x="92" y="26" font-family="ui-monospace, monospace" font-size="14" style="fill: var(--color-muted)">→</text>
+                        <g>
+                            <rect class="chart-bar" x="110" y="14" width="14" height="14" rx="2"/>
+                            <rect class="chart-bar" x="128" y="14" width="14" height="14" rx="2"/>
+                            <rect class="chart-bar" x="146" y="14" width="14" height="14" rx="2"/>
+                            <text x="168" y="28" font-family="ui-monospace, monospace" font-size="20" font-weight="700" style="fill: var(--color-accent)">∞</text>
+                        </g>
+                        <text x="0" y="44" font-family="ui-monospace, monospace" font-size="7" style="fill: var(--color-muted)">before: 8 always-on</text>
+                        <text x="110" y="44" font-family="ui-monospace, monospace" font-size="7" style="fill: var(--color-muted)">after: terraform + PRs</text>
+                    </svg>
+                    <div class="panel-foot">
+                        <strong>50%+ non-prod savings</strong> · provisioned on PR creation
+                    </div>
+                </article>
+
+                <!-- Panel 5: Events -->
+                <article class="panel">
+                    <div class="panel-title">
+                        <span class="panel-title-text">event throughput</span>
+                        <span class="panel-trend neutral">99.9% uptime</span>
+                    </div>
+                    <div class="panel-value">50<small>K/min</small></div>
+                    <svg class="panel-chart" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
+                        <!-- Wave pattern showing sustained high throughput -->
+                        <line class="chart-axis" x1="0" y1="42" x2="200" y2="42"/>
+                        <line class="chart-axis" x1="0" y1="8" x2="200" y2="8"/>
+                        <path class="chart-fill" d="M 0,18 Q 10,12 20,15 T 40,16 T 60,12 T 80,14 T 100,11 T 120,15 T 140,13 T 160,12 T 180,14 T 200,13 L 200,50 L 0,50 Z"/>
+                        <path class="chart-line" d="M 0,18 Q 10,12 20,15 T 40,16 T 60,12 T 80,14 T 100,11 T 120,15 T 140,13 T 160,12 T 180,14 T 200,13"/>
+                    </svg>
+                    <div class="panel-foot">
+                        <strong>Outbox + idempotent consumers</strong> · zero event loss
+                    </div>
+                </article>
+
+                <!-- Panel 6: MTTR -->
+                <article class="panel">
+                    <div class="panel-title">
+                        <span class="panel-title-text">MTTR</span>
+                        <span class="panel-trend">▼ −70%</span>
+                    </div>
+                    <div class="panel-value">~15<small>min</small></div>
+                    <svg class="panel-chart" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
+                        <!-- Bar comparison -->
+                        <rect class="chart-bar-bg" x="0" y="14" width="90" height="22" rx="2"/>
+                        <rect class="chart-bar-bg" x="0" y="14" width="90" height="22" rx="2" opacity="0.3"/>
+                        <rect class="chart-bar" x="110" y="22" width="28" height="14" rx="2"/>
+                        <text x="0" y="11" font-family="ui-monospace, monospace" font-size="7" style="fill: var(--color-muted)">BEFORE</text>
+                        <text x="110" y="19" font-family="ui-monospace, monospace" font-size="7" style="fill: var(--color-muted)">AFTER</text>
+                        <text x="0" y="46" font-family="ui-monospace, monospace" font-size="8" style="fill: var(--color-text-light)">~50 min</text>
+                        <text x="110" y="46" font-family="ui-monospace, monospace" font-size="8" style="fill: var(--color-accent)" font-weight="600">~15 min</text>
+                    </svg>
+                    <div class="panel-foot">
+                        <strong>Circuit breakers + graceful degrade</strong> · ~60% self-healed
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PHILOSOPHY -->
+        <section class="philosophy" id="philosophy">
+            <h2>Philosophy</h2>
+            <div class="essay">
+                <p>Most engineering organizations run on hope.</p>
+                <p>
+                    Hope that the on-call engineer remembers the runbook at 2 AM. Hope that a new developer doesn't commit a secret. Hope that the <code>WHERE tenant_id = ?</code> clause is in every query. Hope that someone shuts down dev environments overnight.
+                </p>
+                <p>Hope is a fine emotion. It is a terrible engineering strategy.</p>
+                <p>
+                    The systems I'm proudest of don't rely on humans being careful. They rely on <strong>architecture making the wrong action impossible</strong> — or at least obvious.
+                </p>
+                <p>
+                    Row-Level Security at the database engine instead of <code>WHERE</code> clauses in queries. Circuit breakers around dependencies instead of retries in handlers. Admission controllers instead of "please don't commit secrets" docs. Ephemeral environments instead of "remember to shut down dev." Allowlisted AI actions instead of "we'll review what it does."
+                </p>
+                <p>
+                    This isn't about distrusting people. It's about respecting them enough to not put their reputation on the line for things the system should handle.
+                </p>
+                <p>That's what I build. Across whatever stack the problem demands.</p>
+            </div>
+        </section>
+
+        <!-- HOW I THINK -->
+        <section class="principles">
+            <h2>How I Think About Systems</h2>
+
+            <div class="principle">
+                <h3>Reliability is recovery speed, not absence of failure.</h3>
+                <p>
+                    I spent the first decade of my career trying to prevent failure. It didn't work — distributed systems break for reasons no checklist anticipates. The shift came when I stopped optimizing for "never breaks" and started optimizing for "recovers fast." Circuit breakers, graceful degradation, chaos experiments, readiness probes. On a recent platform that approach cut MTTR by 70% and roughly 60% of incidents began self-healing without human intervention.
+                </p>
+            </div>
+
+            <div class="principle">
+                <h3>Cost discipline is engineering, not budgeting.</h3>
+                <p>
+                    Cloud bills don't grow because finance is bad at math. They grow because engineers leave the lights on. The biggest wins come from architectural choices — ephemeral environments instead of always-on, elastic pools instead of dedicated per-tenant, right-sized SKUs with autoscaling as a safety net. On a recent platform this approach reduced cloud spend by 60% over six months without sacrificing reliability or security.
+                </p>
+            </div>
+
+            <div class="principle">
+                <h3>AI is a force multiplier, not a decision maker.</h3>
+                <p>
+                    Most "AI for operations" pitches I've seen treat the LLM as the brain. That's backwards. The LLM is bad at detecting anomalies, bad at correlating signals, and terrible at being trusted with unconstrained action. It's <em>excellent</em> at reasoning about structured context. Build the structure with cheap, fast, deterministic code. Use the LLM only where reasoning is the actual job. Always with allowlisted actions and a kill switch.
+                </p>
+            </div>
+
+            <div class="principle">
+                <h3>Knowing when to stop is a senior skill.</h3>
+                <p>
+                    The hardest engineering decisions aren't about what to build. They're about what to stop building. The last 10% of a cost optimization. The fifth abstraction layer. The "while we're in there" cleanup that doubles the PR size. Senior engineers ship. Principal engineers know when shipping more would cost more than it returns.
+                </p>
+            </div>
         </section>
 
         <!-- WORK -->
-        <section class="work">
-            <h2>Featured Work</h2>
+        <section class="work" id="work">
+            <h2>Selected Work</h2>
+            <p class="section-intro">
+                Patterns I've built and outcomes I've delivered. Specific implementations stay behind their NDAs; the architectural principles are public.
+            </p>
 
             <article class="card">
-                <h3>AI-Powered SRE System</h3>
-                <p class="meta">In development · Azure OpenAI · Statistical anomaly detection · LLM reasoning</p>
+                <p class="card-kicker">Multi-tenant platform · 400+ enterprise clients</p>
+                <h3>Hybrid Tenant Isolation</h3>
                 <p>
-                    Multi-layered observability platform combining statistical anomaly detection, correlation engine across streaming telemetry, and Azure OpenAI for incident pattern matching. The LLM doesn't detect — it reasons about structured context. Strict guardrails, kill switches, and allowlisted actions. Goal: reduce MTTR through pattern recognition and guarded auto-remediation on tier-1 services.
+                    Designed a tiered isolation model for a multi-tenant SaaS platform handling financial data under HIPAA-adjacent compliance. Top-revenue tenants get dedicated databases — physical separation, no possibility of cross-tenant access. Standard tenants share databases with Row-Level Security enforced at the engine level, not the application layer. Trial tenants share a single database.
+                </p>
+                <p>
+                    Result: zero cross-tenant data leakage. Engineers stopped worrying about whether they remembered the filter — the database engine guaranteed it.
                 </p>
             </article>
 
             <article class="card">
-                <h3>AI Drawing Analyzer</h3>
-                <p class="meta">Side project · Claude Vision API · Computer vision · Manufacturing automation</p>
-                <p>
-                    Computer vision tool that reads technical engineering drawings (PDF, JPG, PNG), extracts material specifications, dimensions, and machining operations, and calculates weight using steel-bar physics. Reduces manual quotation turnaround from 1-2 days to under 30 minutes for a family manufacturing business.
-                </p>
-            </article>
-
-            <article class="card">
+                <p class="card-kicker">Cloud cost optimization · Published pattern</p>
                 <h3>Ephemeral Environments at Scale</h3>
-                <p class="meta">Pattern · Terraform · GitHub Actions · 50%+ cost savings</p>
                 <p>
-                    Replaced 8 always-on non-production environments with 3 permanent plus on-demand ephemeral environments. Every PR auto-provisions an isolated Kubernetes namespace, dedicated database with seed data, and Key Vault secrets — destroyed automatically after use. Documented as a public pattern.
+                    Replaced eight always-on non-production environments with three permanent plus on-demand ephemeral environments. Each pull request auto-provisions an isolated Kubernetes namespace, dedicated database with seed data, and Key Vault secrets — destroyed automatically after use. Provisioned via Terraform, orchestrated through GitHub Actions.
+                </p>
+                <p>
+                    Result: 50%+ reduction in non-production cloud spend. Zero team discipline required.
                 </p>
                 <p class="card-links">
                     <a href="https://pawanpalblog.wordpress.com/2025/07/27/ephemeral-environments-cost-effective-devops-strategy/" target="_blank" rel="noopener">Read the pattern →</a>
@@ -105,66 +317,216 @@
             </article>
 
             <article class="card">
-                <h3>RamayanaPath</h3>
-                <p class="meta">Open source · Next.js · TypeScript · Full-stack</p>
+                <p class="card-kicker">AI Operations · In development</p>
+                <h3>AI-Powered SRE System</h3>
                 <p>
-                    Open-source Next.js application for reading the Ramayana with multi-language translations and verse-level navigation. Built for personal use and shared publicly. Demonstrates full-stack work outside the platform engineering domain.
+                    Multi-layered architecture for incident reduction on tier-1 services. Statistical models handle anomaly detection (fast, cheap, deterministic). A correlation engine builds structured incident context. Azure OpenAI reasons about the context to produce diagnoses and recommended remediation — chosen from an allowlist of safe actions, not invented.
+                </p>
+
+                <div class="diagram"><span class="diagram-body"><span class="muted">// architecture sketch</span>
+
+  <span class="muted">┌──────────────────────────────┐</span>
+  <span class="muted">│</span>  metrics · logs · traces     <span class="muted">│</span>   <span class="muted"># app insights + prometheus</span>
+  <span class="muted">└──────────────┬───────────────┘</span>
+                 <span class="muted">▼</span>
+  <span class="muted">┌──────────────────────────────┐</span>
+  <span class="muted">│</span>  <span class="accent">anomaly detection</span>           <span class="muted">│</span>   <span class="muted"># z-score, EMA, percentile</span>
+  <span class="muted">└──────────────┬───────────────┘</span>
+                 <span class="muted">▼</span>
+  <span class="muted">┌──────────────────────────────┐</span>
+  <span class="muted">│</span>  <span class="accent">correlation engine</span>          <span class="muted">│</span>   <span class="muted"># vector similarity search</span>
+  <span class="muted">└──────────────┬───────────────┘</span>
+                 <span class="muted">▼</span>
+  <span class="muted">┌──────────────────────────────┐</span>
+  <span class="muted">│</span>  <span class="accent">llm reasoning</span>               <span class="muted">│</span>   <span class="muted"># azure openai · structured</span>
+  <span class="muted">└──────────────┬───────────────┘</span>
+                 <span class="muted">▼</span>
+  <span class="muted">┌──────────────────────────────┐</span>
+  <span class="muted">│</span>  <span class="warn">allowlisted actions</span>         <span class="muted">│</span>   <span class="muted"># kill switch · audit log</span>
+  <span class="muted">└──────────────────────────────┘</span></span></div>
+
+                <p>
+                    Goal: reduce MTTR by automating routine 2 AM incidents while keeping humans in the loop for novel ones. Progressive trust model — observe, suggest, then auto-remediate with strict guardrails.
+                </p>
+            </article>
+
+            <article class="card">
+                <p class="card-kicker">Performance · Patient-facing healthcare platform</p>
+                <h3>4× Throughput Improvement</h3>
+                <p>
+                    Inherited a system where clinicians waited five seconds per patient chart. Profiled with distributed tracing and found 70% of latency in sequential database calls. Parallelized independent queries, introduced Redis as a caching layer, moved non-critical work (audit logging, notifications) to async queues with at-least-once delivery semantics.
+                </p>
+                <p>
+                    Result: p95 latency from five seconds to under 600 milliseconds. Throughput from 200 to 800 requests per second.
+                </p>
+            </article>
+        </section>
+
+        <!-- SIDE PROJECTS -->
+        <section class="side">
+            <h2>Side Projects</h2>
+
+            <article class="card">
+                <p class="card-kicker">Computer vision · Claude API · Private deployment</p>
+                <h3>AI Drawing Analyzer</h3>
+                <p>
+                    A computer vision tool I built for an industrial client. Reads technical engineering drawings &mdash; PDF, JPG, PNG &mdash; and extracts material specifications, dimensions, and machining operations. Calculates part weight using steel-bar physics. Reduces manual quotation turnaround from days to under 30 minutes.
+                </p>
+                <p>
+                    Built in evenings. Lives in production. The kind of project that reminds me good engineering isn't about scale &mdash; it's about removing toil that doesn't need to exist.
+                </p>
+            </article>
+
+            <article class="card">
+                <p class="card-kicker">Open source · Next.js · TypeScript</p>
+                <h3>RamayanPath</h3>
+                <p>
+                    An open-source Next.js application for reading the Ramayan with multi-language translations and verse-level navigation. A personal project that lives outside my professional stack &mdash; a useful reminder that good engineering principles transfer across languages and frameworks.
+                </p>
+                <p class="card-links">
+                    <a href="https://ramayanpath.com/" target="_blank" rel="noopener">Visit site →</a>
+                    &nbsp;&nbsp;·&nbsp;&nbsp;
+                    <a href="https://github.com/pawanprakashpal/RamayanaPath" target="_blank" rel="noopener">GitHub →</a>
                 </p>
             </article>
         </section>
 
         <!-- WRITING -->
-        <section class="writing">
+        <section class="writing" id="writing">
             <h2>Writing</h2>
+            <p class="section-intro">
+                Patterns, philosophies, and the occasional rant about why most engineering orgs over-rely on documentation.
+            </p>
             <ul class="post-list">
                 <li>
                     <a href="https://pawanpalblog.wordpress.com/2025/07/27/ephemeral-environments-cost-effective-devops-strategy/" target="_blank" rel="noopener">
-                        Ephemeral Environments — Cost-Effective DevOps Strategy
+                        Ephemeral Environments — A Cost-Effective DevOps Strategy
                     </a>
-                    <span class="post-meta">A working pattern for replacing always-on non-prod environments with on-demand infrastructure. 50%+ cost savings.</span>
+                    <span class="post-meta">A working pattern for replacing always-on non-prod environments with on-demand infrastructure. Cuts spend by 50%+ without sacrificing reliability.</span>
                 </li>
             </ul>
             <p class="more-link">
-                <a href="https://pawanpalblog.wordpress.com/" target="_blank" rel="noopener">All posts on the blog →</a>
+                <a href="https://pawanpalblog.wordpress.com/" target="_blank" rel="noopener">→ All posts on the blog</a>
             </p>
         </section>
 
         <!-- STACK -->
-        <section class="stack">
+        <section class="stack" id="stack">
             <h2>Stack</h2>
+            <p class="section-intro">
+                The tools I reach for most often. Like any senior engineer, I treat them as means, not ends — the right tool depends on the problem.
+            </p>
             <div class="stack-grid">
+
                 <div>
-                    <h4>Cloud & Infrastructure</h4>
-                    <p>Azure, Kubernetes (AKS), Docker, Helm, Terraform, Ansible</p>
+                    <h4>Cloud & Platform</h4>
+                    <div class="chips">
+                        <span class="chip">Azure</span>
+                        <span class="chip">AKS</span>
+                        <span class="chip">Kubernetes</span>
+                        <span class="chip">Docker</span>
+                        <span class="chip">Helm</span>
+                        <span class="chip">Service Bus</span>
+                        <span class="chip">Event Hubs</span>
+                        <span class="chip">App Insights</span>
+                        <span class="chip">Key Vault</span>
+                        <span class="chip">Azure Functions</span>
+                    </div>
                 </div>
+
                 <div>
-                    <h4>Languages & Frameworks</h4>
-                    <p>C#, .NET Core, ASP.NET, Python, PowerShell, JavaScript</p>
+                    <h4>Infrastructure as Code</h4>
+                    <div class="chips">
+                        <span class="chip">Terraform</span>
+                        <span class="chip">Ansible</span>
+                        <span class="chip">GitHub Actions</span>
+                        <span class="chip">Azure DevOps</span>
+                        <span class="chip">Bicep</span>
+                    </div>
                 </div>
+
+                <div>
+                    <h4>Languages</h4>
+                    <div class="chips">
+                        <span class="chip">C#</span>
+                        <span class="chip">.NET Core</span>
+                        <span class="chip">ASP.NET</span>
+                        <span class="chip">Python</span>
+                        <span class="chip">PowerShell</span>
+                        <span class="chip">JavaScript</span>
+                        <span class="chip">TypeScript</span>
+                    </div>
+                </div>
+
                 <div>
                     <h4>Distributed Systems</h4>
-                    <p>Microservices, Event-driven design, CQRS, Saga Pattern, Outbox Pattern, Circuit Breaker</p>
+                    <div class="chips">
+                        <span class="chip">Microservices</span>
+                        <span class="chip">Event-driven</span>
+                        <span class="chip">CQRS</span>
+                        <span class="chip">Saga Pattern</span>
+                        <span class="chip">Outbox Pattern</span>
+                        <span class="chip">Circuit Breaker</span>
+                        <span class="chip">Multi-tenant</span>
+                    </div>
                 </div>
+
                 <div>
                     <h4>Data</h4>
-                    <p>Azure SQL, PostgreSQL, Cosmos DB, Redis, Row-Level Security, Elastic Pools</p>
+                    <div class="chips">
+                        <span class="chip">Azure SQL</span>
+                        <span class="chip">PostgreSQL</span>
+                        <span class="chip">Cosmos DB</span>
+                        <span class="chip">Redis</span>
+                        <span class="chip">Row-Level Security</span>
+                        <span class="chip">Elastic Pools</span>
+                    </div>
                 </div>
+
                 <div>
                     <h4>Observability</h4>
-                    <p>OpenTelemetry, Application Insights, Prometheus, Grafana, Distributed Tracing</p>
+                    <div class="chips">
+                        <span class="chip">OpenTelemetry</span>
+                        <span class="chip">Prometheus</span>
+                        <span class="chip">Grafana</span>
+                        <span class="chip">Distributed Tracing</span>
+                        <span class="chip">SLO / SLI</span>
+                    </div>
                 </div>
+
                 <div>
-                    <h4>CI/CD & Security</h4>
-                    <p>GitHub Actions, Azure DevOps, Key Vault, Workload Identity, HIPAA Compliance</p>
+                    <h4>Security & Compliance</h4>
+                    <div class="chips">
+                        <span class="chip">Entra ID</span>
+                        <span class="chip">Workload Identity</span>
+                        <span class="chip">CSI Secrets Driver</span>
+                        <span class="chip">Zero Trust</span>
+                        <span class="chip">HIPAA</span>
+                    </div>
                 </div>
+
+                <div>
+                    <h4>AI & ML</h4>
+                    <div class="chips">
+                        <span class="chip">Azure OpenAI</span>
+                        <span class="chip">Claude API</span>
+                        <span class="chip">RAG</span>
+                        <span class="chip">Vector Search</span>
+                        <span class="chip">Eval Suites</span>
+                    </div>
+                </div>
+
             </div>
         </section>
 
-        <!-- CONTACT -->
-        <section class="contact">
-            <h2>Contact</h2>
+        <!-- CONNECT -->
+        <section class="connect" id="connect">
+            <h2>Connect</h2>
             <p>
-                Currently open to Principal-level platform engineering roles. Based in Naperville, IL — open to Redmond, Chicago, and remote.
+                Open to conversations about platform engineering, distributed systems, and AI infrastructure. Based in Naperville, Illinois — open to Redmond, Chicago, or remote.
+            </p>
+            <p>
+                I read every message but reply slowly. The fastest way to reach me is email or LinkedIn.
             </p>
             <p class="contact-links">
                 <a href="mailto:onlypawanpal@gmail.com">onlypawanpal@gmail.com</a>
@@ -172,12 +534,73 @@
                 <a href="https://www.linkedin.com/in/pawanprakashpal/" target="_blank" rel="noopener">LinkedIn</a>
                 <span class="dot">·</span>
                 <a href="https://github.com/pawanprakashpal" target="_blank" rel="noopener">GitHub</a>
+                <span class="dot">·</span>
+                <a href="https://pawanpalblog.wordpress.com/" target="_blank" rel="noopener">Blog</a>
             </p>
         </section>
 
         <footer>
-            <p>© 2026 Pawan Prakash Pal · <span class="muted">Built with HTML, CSS, and restraint.</span></p>
+            <p>© 2026 Pawan Prakash Pal · <span class="muted">// built with html, css, and restraint</span></p>
         </footer>
     </main>
+
+    <!-- Theme toggle + animated stat counters -->
+    <script>
+        // Theme toggle
+        function toggleTheme() {
+            var current = document.documentElement.getAttribute('data-theme');
+            if (!current) {
+                // No explicit theme set — check what the user is currently seeing
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                current = prefersDark ? 'dark' : 'light';
+            }
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+        }
+
+        // Animated stat counters — count up when scrolled into view
+        function animateCounters() {
+            var stats = document.querySelectorAll('.stat-number[data-target]');
+            var observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        var el = entry.target;
+                        if (el.dataset.animated) return;
+                        el.dataset.animated = 'true';
+                        var target = parseInt(el.dataset.target, 10);
+                        var suffix = el.dataset.suffix || '';
+                        var hasSubscript = el.querySelector('small');
+                        var subscript = hasSubscript ? hasSubscript.outerHTML : '';
+                        var duration = 1200;
+                        var startTime = null;
+
+                        function step(timestamp) {
+                            if (!startTime) startTime = timestamp;
+                            var progress = Math.min((timestamp - startTime) / duration, 1);
+                            // Ease-out cubic
+                            var eased = 1 - Math.pow(1 - progress, 3);
+                            var current = Math.floor(target * eased);
+                            el.innerHTML = current + suffix + subscript;
+                            if (progress < 1) {
+                                requestAnimationFrame(step);
+                            } else {
+                                el.innerHTML = target + suffix + subscript;
+                            }
+                        }
+                        requestAnimationFrame(step);
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            stats.forEach(function(stat) { observer.observe(stat); });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', animateCounters);
+        } else {
+            animateCounters();
+        }
+    </script>
 </body>
 </html>
